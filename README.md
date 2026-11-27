@@ -6,7 +6,7 @@ I build complete working software from data ingestion to cloud-deployed UIs, wit
 
 MSc in Cloud-based Software Engineering from Vaasa University of Applied Sciences (2025). CyberStart certified. TryHackMe Cyber 101.
 
-Currently open to **Full-Stack Developer**, **Software Developer**, and **Cybersecurity / AppSec** roles, Onsite and Hybrid.
+Currently open to **Full-Stack Developer**, **Software Developer**, and **Cybersecurity / AppSec** roles, Onsite, Hybrid and Remote.
 Finnish work permit holder. No sponsorship required.
 
 ---
@@ -73,10 +73,10 @@ and displays battery health metrics in a React UI with threshold-based alerting.
 
 Nordic-style property platform for first-time home buyers in Finland. Vanilla JavaScript SPA
 with property search, area filtering, mortgage calculator, a 12-step buying guide, and an
-OpenAI-powered AI chat assistant. Config-driven via `site.config.js`; acceptance-tested with
+AI chat assistant (Google Gemini by default, through an OpenAI-compatible API). Config-driven via `site.config.js`; acceptance-tested with
 Robot Framework (navigation, search, calculator suites). Auth via Supabase, deployed on Vercel.
 
-**Stack:** `Vanilla JS` `Supabase` `OpenAI API` `Robot Framework` `Vercel`
+**Stack:** `Vanilla JS` `Supabase` `Gemini API` `Robot Framework` `Vercel`
 
 ---
 
