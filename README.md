@@ -1,12 +1,12 @@
 # Hi, I'm Pavithra Subramaniyam 👋
 
-**Full-Stack Developer | Cloud & DevOps | Security-Aware Engineer | Based in Finland 🇫🇮**
+**AI Full-Stack Developer | Cloud & DevOps | Automation & API Integrations | Based in Finland 🇫🇮**
 
 I build complete working software from data ingestion to cloud-deployed UIs, with a security-first mindset baked in from production AWS work, a thesis on secure serverless architecture, and hands-on cybersecurity training.
 
 MSc in Cloud-based Software Engineering from Vaasa University of Applied Sciences (2025). CyberStart certified. TryHackMe Cyber 101.
 
-Currently open to **Full-Stack Developer**, **Software Developer**, and **Cybersecurity / AppSec** roles, Onsite, Hybrid and Remote.
+Currently open to **AI Full-Stack Developer**, **Software Developer**, and **Cybersecurity / AppSec** roles, Onsite, Hybrid and Remote.
 Finnish work permit holder. No sponsorship required.
 
 ---
